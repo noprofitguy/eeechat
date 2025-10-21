@@ -60,7 +60,7 @@ let messages = JSON.parse(localStorage.getItem("chat_messages") || "[]");
 messages.forEach(m=>addMsg(m.text,m.type,m.user,m.avatar));
 
 // websocket
-const ws = new WebSocket("wss://chat-ws-4lbe.onrender.com/");
+const ws = new WebSocket("wss://studious-fiesta-97qgwjx5v47737g46-8765.app.github.dev/");
 ws.onopen = ()=>{
   // tell server our username
   ws.send(JSON.stringify({user:username,text:""}));
